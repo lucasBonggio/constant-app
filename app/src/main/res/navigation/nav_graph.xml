@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_habits">
+
+    <fragment
+        android:id="@+id/nav_habits"
+        android:name="com.lucasbonggio.constantapp.ui.habits.HabitsFragment"
+        android:label="Habits" />
+
+    <fragment
+        android:id="@+id/nav_records"
+        android:name="com.lucasbonggio.constantapp.ui.records.RecordsFragment"
+        android:label="Registers" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.lucasbonggio.constantapp.ui.ProfileFragment"
+        android:label="Profile" />
+
+</navigation>
